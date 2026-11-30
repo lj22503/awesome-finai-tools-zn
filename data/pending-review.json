@@ -4,6 +4,94 @@
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
+      "id": "clawhub-smyx-plant-wilting-quantification-analysis",
+      "slug": "smyx-plant-wilting-quantification-analysis",
+      "name": "Plant Wilting Quantification (Underwatering / Overwatering) | 植物萎蔫程度量化（缺水/水多）",
+      "description": "AI-powered plant wilting quantification from full-plant images via smart pots or fixed cameras. Detects leaf-stem angle (leaf droop), stem straightness, and leaf turgidity to quantify wilting severity",
+      "link": "https://clawhub.ai/18072937735/skills/smyx-plant-wilting-quantification-analysis",
+      "source": "clawhub",
+      "downloads": 2625,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-hekouwang-stock-data-reader-skill",
+      "slug": "hekouwang-stock-data-reader-skill",
+      "name": "个股公开数据速读（A股 · akshare）",
+      "description": "A 股个股公开数据速读：akshare 拉资金流/估值/财务并出中立复盘图文，守不荐股合规护栏；贴图仅用本地字体与系统字体",
+      "link": "https://clawhub.ai/huiyonghkw/skills/hekouwang-stock-data-reader-skill",
+      "source": "clawhub",
+      "downloads": 1372,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-cue-announcement-daily-cn",
+      "slug": "cue-announcement-daily-cn",
+      "name": "公告速览·A股",
+      "description": "A股公告速览：输入一家公司名／六位代码或一份自选清单，产出当日（或指定日期窗内）公告的逐条要点清单——每条带公告标题＋披露日期＋关键数逐字，同类事项自动串成前后两条对照，缺的点名「未检索到」。评级、目标价、走势判断一律 [待人工]，不预测、不代下单。Do NOT use for: 投资建议或买卖决策、未检索到的公告编造或补全、收益与风险承诺。Triggers: 今天有什么公告 / 当日公告 / 公",
+      "link": "https://clawhub.ai/huhoo/skills/cue-announcement-daily-cn",
+      "source": "clawhub",
+      "downloads": 212,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-trading-signal",
+      "slug": "trading-signal",
+      "name": "trading-signal",
+      "description": "# Trading Signal Skill ## Overview This skill retrieves on-chain Smart Money trading signals to help users track professional investors: Get smart money buy/sell signals Compare signal trigger price w",
+      "link": "https://clawhub.ai/skills-sh/binance/binance-skills-hub/trading-signal",
+      "source": "clawhub",
+      "downloads": 12543,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-trading-idea-analyst",
+      "slug": "trading-idea-analyst",
+      "name": "trading-idea-analyst",
+      "description": "Structured research process for generating and stress-testing trading ideas from the full macro picture instead of the latest headline. Use when the user asks for trade ideas, a market outlook, \"what ",
+      "link": "https://clawhub.ai/maximsinyaev/skills/trading-idea-analyst",
+      "source": "clawhub",
+      "downloads": 182,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-streeteasy-api",
+      "slug": "streeteasy-api",
+      "name": "StreetEasy API - NYC Rentals, Sales, Buildings, Market Data",
+      "description": "StreetEasy API for StreetEasy (streeteasy.com, Zillow Group's New York City real estate site covering NYC's five boroughs and North New Jersey) - what NYC rentals ask and what they net after free mont",
+      "link": "https://clawhub.ai/scavio-ai/skills/streeteasy-api",
+      "source": "clawhub",
+      "downloads": 98,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-deepclaw-math-analysis",
+      "slug": "deepclaw-math-analysis",
+      "name": "Math Analysis",
+      "description": "Companion skill for quantitative analysis and mathematical verification inside the research pipeline; use when results, formulas, or statistics need to be computed or checked with math tools.",
+      "link": "https://clawhub.ai/yihanghu2004/skills/deepclaw-math-analysis",
+      "source": "clawhub",
+      "downloads": 0,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-nm-conjure-glm-delegation",
+      "slug": "nm-conjure-glm-delegation",
+      "name": "glm-delegation",
+      "description": "Delegates tasks to Z.ai GLM-5.x via the stock claude binary and an endpoint swap",
+      "link": "https://clawhub.ai/athola/skills/nm-conjure-glm-delegation",
+      "source": "clawhub",
+      "downloads": 212,
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
       "id": "clawhub-lingxi-financialsearch-skill",
       "slug": "lingxi-financialsearch-skill",
       "name": "国泰海通证券-灵犀金融数据查询",
@@ -3658,6 +3746,14 @@
       "inferred_org": "晨会纪要",
       "link": "https://clawhub.ai/huhoo/skills/cue-cn-morning-brief",
       "found_date": "2026-11-09"
+    },
+    {
+      "name": "公告速览·A股",
+      "desc": "A股公告速览：输入一家公司名／六位代码或一份自选清单，产出当日（或指定日期窗内）公告的逐条要点清单——每条带公告标题＋披露日期＋关键数逐字，同类事项自动串成前后两条对照，缺的点名「未检索到」。评级、目标价、走势判断一律 [待人工]，不预测、不代下单。Do NOT use for: 投资建议或买卖决策、未检索到的公告编造或补全、收益与风险承诺。Triggers: 今天有什么公告 / 当日公告 / 公告清单 / 公告速览 / 这周发了什么 / 自选清单公告； daily announcement digest / A-share filing list",
+      "source": "ClawHub",
+      "inferred_org": "公告速览",
+      "link": "https://clawhub.ai/huhoo/skills/cue-announcement-daily-cn",
+      "found_date": "2026-11-30"
     }
   ],
   "github_candidates": [
