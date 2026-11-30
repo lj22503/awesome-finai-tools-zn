@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-23",
-  "last_updated": "2026-11-23",
+  "version": "2026-11-30",
+  "last_updated": "2026-11-30",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
@@ -3336,6 +3336,36 @@
       "source": "npm",
       "found_date": "2026-11-23",
       "status": "pending_review"
+    },
+    {
+      "name": "dsh-connector-adapter",
+      "version": "1.0.0-alpha.1",
+      "description": "Lets a DSH sign in to another DSH's dsh-agent-connector through DSH's stock MCP client, with normal OAuth.",
+      "link": "https://www.npmjs.com/package/dsh-connector-adapter",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "name": "@mrfentmen/farmers-market-stock-mcp",
+      "version": "1.0.0",
+      "description": "Farmers Market Stock Audit: track market-day stock and vendors. Real local JSON analysis, 25 MCP tools, no paywall.",
+      "link": "https://www.npmjs.com/package/@mrfentmen/farmers-market-stock-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "name": "@superdurable/connector-tushare",
+      "version": "0.1.0",
+      "description": "Tushare connector for Dex TypeScript applications",
+      "link": "https://www.npmjs.com/package/@superdurable/connector-tushare",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-11-30",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -4025,6 +4055,18 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-11-23",
+      "status": "pending_review"
+    },
+    {
+      "name": "awesome-finance-mcp",
+      "full_name": "BlockRunAI/awesome-finance-mcp",
+      "description": "A curated list of MCP servers for AI finance agents",
+      "link": "https://github.com/BlockRunAI/awesome-finance-mcp",
+      "stars": 271,
+      "language": "",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-11-30",
       "status": "pending_review"
     }
   ]
