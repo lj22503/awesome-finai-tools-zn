@@ -2,7 +2,7 @@
 
 ## 网站/仓库简介
 
-Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-tools-zn），收录可接入 AI Agent 的 Market Data MCP、量化框架、券商 Skills、交易接口、数据 API，共 55 个工具、24 家机构 Skill。每周自动巡检 GitHub / npm / PyPI 更新。数据更新日期：2026-09-21。
+Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-tools-zn），收录可接入 AI Agent 的 Market Data MCP、量化框架、券商 Skills、交易接口、数据 API，共 56 个工具、24 家机构 Skill。每周自动巡检 GitHub / npm / PyPI 更新。数据更新日期：2026-09-21。
 
 ## 核心页面
 
@@ -95,6 +95,7 @@ Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-t
 | 工具 | 类型 | 费用 | 一句话描述 |
 |------|------|------|-----------|
 | OpenCLI SinaFinance | CLI | ✅ | 新浪财经新闻/滚动资讯/个股新闻 |
+| FinHot | MCP | ✅ | 免费只读中英双语财经新闻热榜与简报 MCP/API，聚合中国监管、交易所公告与全球财经快讯… |
 
 ## 机构 Skill 矩阵
 
