@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30",
-  "last_updated": "2026-11-30",
+  "version": "2026-12-07",
+  "last_updated": "2026-12-07",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
@@ -3454,6 +3454,26 @@
       "source": "npm",
       "found_date": "2026-11-30",
       "status": "pending_review"
+    },
+    {
+      "name": "@adatechnology/stock-mcp",
+      "version": "0.1.1",
+      "description": "MCP server for ingredient stock (levels below minimum, expiring batches, losses report in money, record loss, write off expired batches, suppliers and last purchase prices) over any API that exposes the @adatechnology/stock-module routes",
+      "link": "https://www.npmjs.com/package/@adatechnology/stock-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "name": "@mrfentmen/community-fridge-stock-mcp",
+      "version": "1.0.0",
+      "description": "Real local JSON analysis of community fridge stock in the Good Neighbor lane. 25 MCP tools, no paywall.",
+      "link": "https://www.npmjs.com/package/@mrfentmen/community-fridge-stock-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-07",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -4163,6 +4183,18 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "name": "binance-mcp-server",
+      "full_name": "AnalyticAce/binance-mcp-server",
+      "description": "Unofficial tools and server implementation for Binance's Model Context Protocol (MCP). Designed to support developers building crypto trading  AI Agents.",
+      "link": "https://github.com/AnalyticAce/binance-mcp-server",
+      "stars": 52,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-07",
       "status": "pending_review"
     }
   ]
