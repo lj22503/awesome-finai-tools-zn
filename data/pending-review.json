@@ -1,8 +1,129 @@
 {
-  "version": "2026-11-30",
-  "last_updated": "2026-11-30",
+  "version": "2026-12-07",
+  "last_updated": "2026-12-07",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
+    {
+      "id": "clawhub-stockstar-debate-view",
+      "slug": "stockstar-debate-view",
+      "name": "StockStar Bull-Bear View - 证券之星多空观点对照",
+      "description": "展示证券之星（stockstar.com）基于公开披露材料整理的多空观点对照内容： 当前更占优方向与置信度、多空对战、交叉质询、多空天平、证据强弱、13 因子、 业绩动能校验、情景路径、后续验证点与更新记录。 本技能仅做第三方观点展示，不构成任何投资建议。 触发词：多空、多空辩论、辩论、看多、看空、多头、空头、观点对照、正反证据、 证据强弱、因子对照、情景路径、验证点、置信度、更新记录、更新时间、",
+      "link": "https://clawhub.ai/stockstar1996/skills/stockstar-debate-view",
+      "source": "clawhub",
+      "downloads": 60,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-satgate-trading",
+      "slug": "satgate-trading",
+      "name": "SatGate Trading",
+      "description": "Trade Robinhood and Kalshi through SatGate's MCP server. One set of caps and shared budgets across both venues, an owner approval gate, signed receipts, and the connection rules an unattended agent ne",
+      "link": "https://clawhub.ai/matt-dean-git/skills/satgate-trading",
+      "source": "clawhub",
+      "downloads": 167,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-bunnings-stock-checker-api",
+      "slug": "bunnings-stock-checker-api",
+      "name": "Bunnings Stock Checker API - Store Stock, Prices by Store, Search, Reviews",
+      "description": "Bunnings API for Bunnings Warehouse (bunnings.com.au and bunnings.co.nz, Australia and New Zealand's largest home improvement and hardware chain; AUD or NZD) - the exact stock units of a product at ea",
+      "link": "https://clawhub.ai/scavio-ai/skills/bunnings-stock-checker-api",
+      "source": "clawhub",
+      "downloads": 79,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-money-finance",
+      "slug": "money-finance",
+      "name": "来财·看钱",
+      "description": "Financial tracking, revenue analytics, expense management, and pricing optimization. Integrates with Stripe for revenue data, tracks unit economics, and generates financial reports. Use when the user ",
+      "link": "https://clawhub.ai/iamzifei/skills/money-finance",
+      "source": "clawhub",
+      "downloads": 74,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-piloterr-market-data",
+      "slug": "piloterr-market-data",
+      "name": "Piloterr Company, Jobs and Property Data",
+      "description": "Get structured public market data with the Piloterr API - company profiles by domain, job listings, marketplace products (Amazon, eBay, Walmart) and real estate listings (Zillow, Realtor.com, Rightmov",
+      "link": "https://clawhub.ai/piloterr/skills/piloterr-market-data",
+      "source": "clawhub",
+      "downloads": 72,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-agentreeve-market-data",
+      "slug": "agentreeve-market-data",
+      "name": "agentreeve-market-data",
+      "description": "Discover AgentReeve crypto market data, preview Bitcoin markets for free, compare live product prices, and request user-approved x402 reads.",
+      "link": "https://clawhub.ai/shakeelamjid/skills/agentreeve-market-data",
+      "source": "clawhub",
+      "downloads": 77,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-bd-stock-live",
+      "slug": "bd-stock-live",
+      "name": "Bangladesh stock market live data and analytics",
+      "description": "Bangladesh stock market data and analytics for DSE (Dhaka Stock Exchange) - prices, signals, EMA channels, Fibonacci levels",
+      "link": "https://clawhub.ai/rashed-mamoon/skills/bd-stock-live",
+      "source": "clawhub",
+      "downloads": 1016,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-forge-quantum-agents",
+      "slug": "forge-quantum-agents",
+      "name": "forge-quantum-agents",
+      "description": "Use the Forge Quantum Agents MCP server to score how exposed a wallet, contract, website or software stack is to quantum attack, and to run real post-quantum cryptography — FIPS 203/204/205 keys, ML-K",
+      "link": "https://clawhub.ai/allinono/skills/forge-quantum-agents",
+      "source": "clawhub",
+      "downloads": 0,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-pomlabs-website-traffic",
+      "slug": "pomlabs-website-traffic",
+      "name": "Trawlyard Website traffic and authority (Semrush public figures)",
+      "description": "Gets website traffic and authority figures as JSON for any list of domains - monthly visits and history, Authority Score, global and country rank, organic and paid search traffic, top keywords, countr",
+      "link": "https://clawhub.ai/pomexplica/skills/pomlabs-website-traffic",
+      "source": "clawhub",
+      "downloads": 41,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-sleepcast",
+      "slug": "sleepcast",
+      "name": "睡前电台 Sleepcast",
+      "description": "睡前电台。按栏目轮换（AI 前沿 / AI-ISP 学习 / 金融股票 / 国际时事 / 新能源汽车 / 英语听力 / 一周综合），联网搜索本周要闻，生成 20–30 分钟口播音频并发送给用户，含呼吸放松引导与晚安。用户主动开口才生成，不自动触发。",
+      "link": "https://clawhub.ai/kitlov/skills/sleepcast",
+      "source": "clawhub",
+      "downloads": 40,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-pomlabs-social-ad-libraries",
+      "slug": "pomlabs-social-ad-libraries",
+      "name": "Trawlyard Social ad libraries (Meta, TikTok, LinkedIn)",
+      "description": "Gets the ads any advertiser runs from the public Meta (Facebook and Instagram), TikTok and LinkedIn ad libraries: ad text, video and image links, landing page, run dates, days running, advertiser, and",
+      "link": "https://clawhub.ai/pomexplica/skills/pomlabs-social-ad-libraries",
+      "source": "clawhub",
+      "downloads": 39,
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
     {
       "id": "clawhub-smyx-plant-wilting-quantification-analysis",
       "slug": "smyx-plant-wilting-quantification-analysis",
@@ -3454,6 +3575,26 @@
       "source": "npm",
       "found_date": "2026-11-30",
       "status": "pending_review"
+    },
+    {
+      "name": "@adatechnology/stock-mcp",
+      "version": "0.1.1",
+      "description": "MCP server for ingredient stock (levels below minimum, expiring batches, losses report in money, record loss, write off expired batches, suppliers and last purchase prices) over any API that exposes the @adatechnology/stock-module routes",
+      "link": "https://www.npmjs.com/package/@adatechnology/stock-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "name": "@mrfentmen/community-fridge-stock-mcp",
+      "version": "1.0.0",
+      "description": "Real local JSON analysis of community fridge stock in the Good Neighbor lane. 25 MCP tools, no paywall.",
+      "link": "https://www.npmjs.com/package/@mrfentmen/community-fridge-stock-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-07",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -3754,6 +3895,30 @@
       "inferred_org": "公告速览",
       "link": "https://clawhub.ai/huhoo/skills/cue-announcement-daily-cn",
       "found_date": "2026-11-30"
+    },
+    {
+      "name": "StockStar Bull-Bear View - 证券之星多空观点对照",
+      "desc": "展示证券之星（stockstar.com）基于公开披露材料整理的多空观点对照内容： 当前更占优方向与置信度、多空对战、交叉质询、多空天平、证据强弱、13 因子、 业绩动能校验、情景路径、后续验证点与更新记录。 本技能仅做第三方观点展示，不构成任何投资建议。 触发词：多空、多空辩论、辩论、看多、看空、多头、空头、观点对照、正反证据、 证据强弱、因子对照、情景路径、验证点、置信度、更新记录、更新时间、最近更新、 版本变化、证券之星",
+      "source": "ClawHub",
+      "inferred_org": "展示证券",
+      "link": "https://clawhub.ai/stockstar1996/skills/stockstar-debate-view",
+      "found_date": "2026-12-07"
+    },
+    {
+      "name": "来财·看钱",
+      "desc": "Financial tracking, revenue analytics, expense management, and pricing optimization. Integrates with Stripe for revenue data, tracks unit economics, and generates financial reports. Use when the user needs revenue tracking, financial reports, pricing optimization, expense management, or says 'revenue', 'MRR', 'ARR', 'finances', 'pricing', 'expenses', 'profit', 'ROAS', or 'unit economics'.",
+      "source": "ClawHub",
+      "inferred_org": "来财",
+      "link": "https://clawhub.ai/iamzifei/skills/money-finance",
+      "found_date": "2026-12-07"
+    },
+    {
+      "name": "睡前电台 Sleepcast",
+      "desc": "睡前电台。按栏目轮换（AI 前沿 / AI-ISP 学习 / 金融股票 / 国际时事 / 新能源汽车 / 英语听力 / 一周综合），联网搜索本周要闻，生成 20–30 分钟口播音频并发送给用户，含呼吸放松引导与晚安。用户主动开口才生成，不自动触发。",
+      "source": "ClawHub",
+      "inferred_org": "睡前电台",
+      "link": "https://clawhub.ai/kitlov/skills/sleepcast",
+      "found_date": "2026-12-07"
     }
   ],
   "github_candidates": [
@@ -4163,6 +4328,18 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-11-30",
+      "status": "pending_review"
+    },
+    {
+      "name": "binance-mcp-server",
+      "full_name": "AnalyticAce/binance-mcp-server",
+      "description": "Unofficial tools and server implementation for Binance's Model Context Protocol (MCP). Designed to support developers building crypto trading  AI Agents.",
+      "link": "https://github.com/AnalyticAce/binance-mcp-server",
+      "stars": 52,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-07",
       "status": "pending_review"
     }
   ]
