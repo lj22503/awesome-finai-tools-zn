@@ -3,7 +3,7 @@
 
 [![Stars](https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square)](https://github.com/lj22503/awesome-finai-tools-zn)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
-[![Tools](https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-55-blue?style=flat-square)](#工具分类)
+[![Tools](https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-56-blue?style=flat-square)](#工具分类)
 [![Updated](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026-09-21-brightgreen?style=flat-square)](#每周自动更新)
 
 > 本仓库收录**中国金融 AI 工具**，包括 **Market Data MCP**、**量化框架**、**券商 Skills**、**金融 CLI**、**Python 金融库**。覆盖 **A股 / 港股 / 基金 / 期货** 行情数据、量化回测、因子挖掘、舆情分析、投研等场景。支持 **OpenClaw / Claude / Cursor / Codex / WorkBuddy / Coze** 等 AI Agent 平台。每周自动巡检更新。
@@ -143,6 +143,7 @@
 | 工具 | 类型 | 费用 | 描述 | 接入 |
 |------|------|------|------|------|
 | [OpenCLI SinaFinance](#opencli-sinafinance) | CLI | ✅ | 新浪财经新闻/滚动资讯/个股新闻 | `npm install -g @jackwener/opencli` |
+| [FinHot](#finhot) | MCP | ✅ | 免费只读中英双语财经新闻热榜与简报 MCP/API，聚合中国监管、交易所公告与全球财经快讯，支持趋势故事、日报… | claude mcp add --transport http finhot [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/api/mcp) |
 
 
 ---
@@ -1225,6 +1226,27 @@ npm install -g @jackwener/opencli
 
 ---
 
+### FinHot
+
+**类型**：MCP　|　**费用**：✅ 免费  
+**GitHub**：[github.com/wangdada8208/finhot-mcp](https://github.com/wangdada8208/finhot-mcp)  
+**官网**：[https://finhot.wangdada8208.xyz/agent](https://finhot.wangdada8208.xyz/agent)  
+**维护方**：wangdada8208  
+
+免费只读中英双语财经新闻热榜与简报 MCP/API，聚合中国监管、交易所公告与全球财经快讯，支持趋势故事、日报/周报和快照同步
+
+**输入**：intent=查询中英财经新闻热榜、演化故事与定期简报 / lang=可选，zh 或 en / query=可选，关键词检索  
+**输出覆盖**：中英财经热榜 / 趋势故事与 AI 摘要 / 日报/周报/月报 / 公告与新闻条目  
+**输出格式**：MCP tools / REST JSON / RSS  
+**接入方式**：远程 MCP / REST API / RSS，无需注册或 API Key  
+
+**安装**：
+```bash
+claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
+```
+
+---
+
 
 ---
 
@@ -1428,4 +1450,4 @@ MIT — 详见 [LICENSE](./LICENSE)
 
 ---
 
-*本文件由 `scripts/generate_readme.py` 自动从 `data/tools.json` / `data/institution-skills.json` / `data/institution-dynamics.json` 生成，最后更新：2026-12-07 23:05*
+*本文件由 `scripts/generate_readme.py` 自动从 `data/tools.json` / `data/institution-skills.json` / `data/institution-dynamics.json` 生成，最后更新：2026-12-08 16:56*
