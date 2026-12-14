@@ -2179,6 +2179,52 @@
         "财务指标",
         "非商业许可"
       ]
+    },
+    {
+      "id": "caibaoct",
+      "name": "财报CT (CaibaoCT)",
+      "category": "analysis",
+      "type": "mcp",
+      "description": "面向沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高去噪、非标审计硬红线核查与申万九大周期商品期货双口径加工价差服务，免注册免 API Key 支持远程 Streamable HTTP MCP、npx、Python 量化负向剔除滤网与 Agent Skill",
+      "input": {
+        "codes_or_sector": "必需，6 位 A 股代码、精确中文简称列表（如 600519,002594）或申万一级行业名（如 有色金属、ALL）"
+      },
+      "output": {
+        "fields": [
+          "signal_level",
+          "signal_label",
+          "redline_count",
+          "health_score",
+          "primary_conclusion",
+          "official_report_verify_hint",
+          "commodity_chains"
+        ],
+        "example": "{\"symbol\":\"600519\",\"name\":\"贵州茅台\",\"signal_level\":\"safe\",\"signal_label\":\"稳健\",\"health_score\":91}"
+      },
+      "access": {
+        "method": "远程 Streamable HTTP MCP (https://caibaoct.com/mcp) / npx / OpenAPI REST",
+        "auth_required": false,
+        "api_key_required": false,
+        "dependencies": []
+      },
+      "installation": {
+        "command": "npx -y caibaoct-mcp",
+        "url": "https://caibaoct.com/mcp",
+        "verification": "curl -fsS \"https://caibaoct.com/api/v1/stock/batch?codes=600519\""
+      },
+      "cost": "free",
+      "official_url": "https://caibaoct.com",
+      "github": "github.com/walkinginw/caibaoct",
+      "maintainer": "walkinginw",
+      "tags": [
+        "a股",
+        "财报排雷",
+        "现金流",
+        "审计红线",
+        "商品期货",
+        "mcp",
+        "量化过滤"
+      ]
     }
   ]
 }

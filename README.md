@@ -3,7 +3,7 @@
 
 [![Stars](https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square)](https://github.com/lj22503/awesome-finai-tools-zn)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
-[![Tools](https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-55-blue?style=flat-square)](#工具分类)
+[![Tools](https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-56-blue?style=flat-square)](#工具分类)
 [![Updated](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026-09-21-brightgreen?style=flat-square)](#每周自动更新)
 
 > 本仓库收录**中国金融 AI 工具**，包括 **Market Data MCP**、**量化框架**、**券商 Skills**、**金融 CLI**、**Python 金融库**。覆盖 **A股 / 港股 / 基金 / 期货** 行情数据、量化回测、因子挖掘、舆情分析、投研等场景。支持 **OpenClaw / Claude / Cursor / Codex / WorkBuddy / Coze** 等 AI Agent 平台。每周自动巡检更新。
@@ -105,6 +105,7 @@
 | [QuantGPT](#quantgpt) | 框架 | ✅ | Agent 驱动的 Alpha 工厂：LLM 自主设计、回测并提交因子到 WorldQuant BRAIN，支… | git clone [GitHub 仓库](https://github.com/Miasyster/QuantGPT) |
 | [tradex-hub](#tradex-hub) | MCP | ✅ | 面向量化与投研的 MCP 工具集线器，聚合 129 个 MCP 工具，统一接入数据、因子、回测与交易相关能力 | git clone [GitHub 仓库](https://github.com/wolfjkd/tradex-hub) |
 | [Awesome Finance Skills](#awesome-finance-skills) | Skill | ✅ | 金融领域 Agent Skills 合集，以标准 Skill 形式封装财报分析、估值建模、行业研究等能力，一条… | `npx skills add RKiding/Awesome-finance-skil…` |
+| [财报CT (CaibaoCT)](#财报ct-caibaoct) | MCP | ✅ | 面向沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高… | `npx -y caibaoct-mcp` |
 
 ### 🔄 Trading（交易执行）
 
@@ -888,6 +889,26 @@ npx skills add RKiding/Awesome-finance-skills
 
 ---
 
+### 财报CT (CaibaoCT)
+
+**类型**：MCP　|　**费用**：✅ 免费  
+**GitHub**：[github.com/walkinginw/caibaoct](https://github.com/walkinginw/caibaoct)  
+**官网**：[https://caibaoct.com](https://caibaoct.com)  
+**维护方**：walkinginw  
+
+面向沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高去噪、非标审计硬红线核查与申万九大周期商品期货双口径加工价差服务，免注册免 API Key 支持远程 Streamable HTTP MCP、npx、Python 量化负向剔除滤网与 Agent Skill
+
+**输入**：codes_or_sector=必需，6 位 A 股代码、精确中文简称列表（如 600519,002594）或申万一级行业名（如 有色金属、ALL）  
+**输出字段**：signal_level / signal_label / redline_count / health_score / primary_conclusion / official_report_verify_hint / commodity_chains  
+**接入方式**：远程 Streamable HTTP MCP ([caibaoct.com](https://caibaoct.com/mcp)) / npx / OpenAPI REST  
+
+**安装**：
+```bash
+npx -y caibaoct-mcp
+```
+
+---
+
 
 #### 🔄 Trading（交易执行）
 
@@ -1428,4 +1449,4 @@ MIT — 详见 [LICENSE](./LICENSE)
 
 ---
 
-*本文件由 `scripts/generate_readme.py` 自动从 `data/tools.json` / `data/institution-skills.json` / `data/institution-dynamics.json` 生成，最后更新：2026-12-07 23:05*
+*本文件由 `scripts/generate_readme.py` 自动从 `data/tools.json` / `data/institution-skills.json` / `data/institution-dynamics.json` 生成，最后更新：2026-12-14 11:02*
