@@ -1,8 +1,107 @@
 {
-  "version": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "version": "2026-12-15",
+  "last_updated": "2026-12-15",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
+    {
+      "id": "clawhub-finance-radar-tool-free",
+      "slug": "finance-radar-tool-free",
+      "name": "股票分析雷达入门",
+      "description": "股票与加密货币基础分析工具，提供价格查询、基本面分析与单只标的评分。Use when 用户需要finance-radar-tool-free相关功能时使用。不适用于超出本技能能力范围的复杂需求。适用于独立开发者、企业团队和自动化工作流场景。支持中文交互，无需复杂配置即开即用。输出结果可直接使用，减少二次加工成本。",
+      "link": "https://clawhub.ai/thcjp/skills/finance-radar-tool-free",
+      "source": "clawhub",
+      "downloads": 913,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-quant-x-v10",
+      "slug": "quant-x-v10",
+      "name": "QUANT-X v10 量化策略仪表盘",
+      "description": "QUANT-X v10 量化策略仪表盘 - 600330 全维度分析。基于腾讯实时数据（qt.gtimg.cn）+ 多因子加权评分 + OBI 4维度 + 5大经典策略（双均线/网格/突破/动量/均值回归）+ 板块联动 + 大单分档 + Backtrader 回测知识。集成 quant-trading、tradingview-quantitative-skills、quant-trading-cn",
+      "link": "https://clawhub.ai/43906351-debug/skills/quant-x-v10",
+      "source": "clawhub",
+      "downloads": 628,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-ashare-analyst",
+      "slug": "ashare-analyst",
+      "name": "A股投研助手：AI选股、龙头战法与每日复盘",
+      "description": "AI选股 · 盘前分析 · 实时盯盘 · 龙头战法 · 情绪周期 · 每日复盘",
+      "link": "https://clawhub.ai/echopai/skills/ashare-analyst",
+      "source": "clawhub",
+      "downloads": 101,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-a-stock-volume-price",
+      "slug": "a-stock-volume-price",
+      "name": "A股量价关系验证",
+      "description": "通过成交量判断价格走势真实性，避免被\"诱多\"或\"诱空\"。用于A股技术分析。",
+      "link": "https://clawhub.ai/haohanyang92/skills/a-stock-volume-price",
+      "source": "clawhub",
+      "downloads": 1771,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-algogene-trading",
+      "slug": "algogene-trading",
+      "name": "algogene-trading",
+      "description": "Connect agents to ALGOGENE, the quant/algo trading cloud — 40+ MCP tools for real-time & historical market/economic data, strategy backtesting on 20+ years of tick data, portfolio optimization, and or",
+      "link": "https://clawhub.ai/algogene-hk/skills/algogene-trading",
+      "source": "clawhub",
+      "downloads": 59,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-pumpfun-trade",
+      "slug": "pumpfun-trade",
+      "name": "Pump.fun Trading",
+      "description": "Trade on pump.fun through the pumpapi (pumpfun.dulyhired.com): check status and fees, read wallet balance, inspect a token, simulate a buy or sell, and - only on an explicit human instruction for that",
+      "link": "https://clawhub.ai/ahsanzahid3/skills/pumpfun-trade",
+      "source": "clawhub",
+      "downloads": 61,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-trading-risk-envelope",
+      "slug": "trading-risk-envelope",
+      "name": "trading-risk-envelope",
+      "description": "Enforces trade limits, asset whitelists, slippage controls, pre-trade MEV simulation, human approval thresholds, and drawdown circuit breakers.",
+      "link": "https://clawhub.ai/mmansillaf/skills/trading-risk-envelope",
+      "source": "clawhub",
+      "downloads": 133,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-industry-research-advisor",
+      "slug": "industry-research-advisor",
+      "name": "Export Market Intelligence",
+      "description": "Export market research report: buyer map, competitive landscape, entry barriers, and price band with entry advice. Every figure carries an evidence grade; no unsourced numbers.",
+      "link": "https://clawhub.ai/code-ranger-dev/skills/industry-research-advisor",
+      "source": "clawhub",
+      "downloads": 78,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-sequenzy-email-marketing",
+      "slug": "sequenzy-email-marketing",
+      "name": "Sequenzy Email Marketing",
+      "description": "Agent guide for operating Sequenzy safely",
+      "link": "https://clawhub.ai/polnikale/skills/sequenzy-email-marketing",
+      "source": "clawhub",
+      "downloads": 3533,
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
     {
       "id": "clawhub-stockstar-debate-view",
       "slug": "stockstar-debate-view",
@@ -3595,6 +3694,26 @@
       "source": "npm",
       "found_date": "2026-12-07",
       "status": "pending_review"
+    },
+    {
+      "name": "agent402-mcp",
+      "version": "0.23.4",
+      "description": "Agentic Finance MCP server: your AI acts on live pages, market data, barcodes, images and voice, paid per call by card or over x402 and MPP. Agent402 is the payment and trust layer for agentic commerce: agents find, pay for and verify paid calls to Agent4",
+      "link": "https://www.npmjs.com/package/agent402-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "name": "wson-dsh-stock-mcp",
+      "version": "0.1.2",
+      "description": "DSH plugin for Wson A-share review data: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
+      "link": "https://www.npmjs.com/package/wson-dsh-stock-mcp",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -3611,6 +3730,13 @@
         "description": "腾讯财经实时行情接口，查询A股、港股、美股、期货、外汇、ETF的实时行情数据。触发关键词：查股价、查行情、查指数、腾讯接口、股票报价、实时行情",
         "platform": "ClawHub",
         "install_method": "clawhub install tencent-finance",
+        "evaluation": "自动发现，待人工评估"
+      },
+      {
+        "skill_name": "QUANT-X v10 量化策略仪表盘",
+        "description": "QUANT-X v10 量化策略仪表盘 - 600330 全维度分析。基于腾讯实时数据（qt.gtimg.cn）+ 多因子加权评分 + OBI 4维度 + 5大经典策略（双均线/网格/突破/动量/均值回归）+ 板块联动 + 大单分档 + Backtrader 回测知识。集成 quant-trading、tradingview-quantitative-skills、quant-trading-cn",
+        "platform": "ClawHub",
+        "install_method": "clawhub install quant-x-v10",
         "evaluation": "自动发现，待人工评估"
       }
     ],
@@ -4340,6 +4466,30 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "name": "investor-agent",
+      "full_name": "ferdousbhai/investor-agent",
+      "description": "A Model Context Protocol server for building an investor agent",
+      "link": "https://github.com/ferdousbhai/investor-agent",
+      "stars": 350,
+      "language": "TypeScript",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "name": "global-stock-data",
+      "full_name": "simonlin1212/global-stock-data",
+      "description": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, central-bank rates & FX, repo",
+      "link": "https://github.com/simonlin1212/global-stock-data",
+      "stars": 2050,
+      "language": "Python",
+      "scope": "cn",
+      "source": "github_search",
+      "found_date": "2026-12-15",
       "status": "pending_review"
     }
   ]
