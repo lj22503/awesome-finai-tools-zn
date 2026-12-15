@@ -344,6 +344,49 @@
       ]
     },
     {
+      "id": "finhot",
+      "name": "FinHot",
+      "category": "news",
+      "type": "mcp",
+      "description": "免费只读中英双语财经新闻热榜与简报 MCP/API，聚合中国监管、交易所公告与全球财经快讯，支持趋势故事、日报/周报和快照同步",
+      "input": {
+        "intent": "查询中英财经新闻热榜、演化故事与定期简报",
+        "lang": "可选，zh 或 en",
+        "query": "可选，关键词检索"
+      },
+      "output": {
+        "format": "MCP tools / REST JSON / RSS",
+        "覆盖": [
+          "中英财经热榜",
+          "趋势故事与 AI 摘要",
+          "日报/周报/月报",
+          "公告与新闻条目"
+        ]
+      },
+      "access": {
+        "method": "远程 MCP / REST API / RSS，无需注册或 API Key",
+        "auth_required": false,
+        "api_key_required": false
+      },
+      "installation": {
+        "command": "claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp",
+        "url": "https://github.com/wangdada8208/finhot-mcp",
+        "verification": "python3 examples/rest-demo.py"
+      },
+      "cost": "free",
+      "official_url": "https://finhot.wangdada8208.xyz/agent",
+      "github": "github.com/wangdada8208/finhot-mcp",
+      "maintainer": "wangdada8208",
+      "tags": [
+        "财经新闻",
+        "金融热榜",
+        "MCP",
+        "双语",
+        "公告",
+        "免费API"
+      ]
+    },
+    {
       "id": "opencli-ths-hot-rank",
       "name": "OpenCLI THS Hot Rank",
       "category": "market_data",
