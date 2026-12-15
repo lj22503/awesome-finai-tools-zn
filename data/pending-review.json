@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "version": "2026-12-15",
+  "last_updated": "2026-12-15",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
@@ -3595,6 +3595,26 @@
       "source": "npm",
       "found_date": "2026-12-07",
       "status": "pending_review"
+    },
+    {
+      "name": "agent402-mcp",
+      "version": "0.23.4",
+      "description": "Agentic Finance MCP server: your AI acts on live pages, market data, barcodes, images and voice, paid per call by card or over x402 and MPP. Agent402 is the payment and trust layer for agentic commerce: agents find, pay for and verify paid calls to Agent4",
+      "link": "https://www.npmjs.com/package/agent402-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "name": "wson-dsh-stock-mcp",
+      "version": "0.1.2",
+      "description": "DSH plugin for Wson A-share review data: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
+      "link": "https://www.npmjs.com/package/wson-dsh-stock-mcp",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -4340,6 +4360,30 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-12-07",
+      "status": "pending_review"
+    },
+    {
+      "name": "investor-agent",
+      "full_name": "ferdousbhai/investor-agent",
+      "description": "A Model Context Protocol server for building an investor agent",
+      "link": "https://github.com/ferdousbhai/investor-agent",
+      "stars": 350,
+      "language": "TypeScript",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "name": "global-stock-data",
+      "full_name": "simonlin1212/global-stock-data",
+      "description": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, central-bank rates & FX, repo",
+      "link": "https://github.com/simonlin1212/global-stock-data",
+      "stars": 2050,
+      "language": "Python",
+      "scope": "cn",
+      "source": "github_search",
+      "found_date": "2026-12-15",
       "status": "pending_review"
     }
   ]
