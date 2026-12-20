@@ -1,6 +1,6 @@
 {
   "version": "2026-09-21",
-  "last_updated": "2026-09-21",
+  "last_updated": "2026-12-20",
   "tools": [
     {
       "id": "opencli-eastmoney-quote",
@@ -2178,6 +2178,64 @@
         "看板",
         "财务指标",
         "非商业许可"
+      ]
+    },
+    {
+      "id": "sparkdata-mcp",
+      "name": "SparkData MCP",
+      "category": "market_data",
+      "type": "mcp",
+      "description": "托管式只读 A 股/指数/公募基金结构化数据 MCP（https://spark-data.cn/mcp），零本地安装、免 Key 可试 4 公开工具，带 Bearer 凭据解锁全 9 只读工具，覆盖 8 大模块 / 197 接口（显式复权、资金流、历史估值、两融、PIT 财报与申万 SW2021 行业）",
+      "input": {
+        "intent": "A股证券代码消歧、显式复权K线、资金流、估值、PIT财报与指数成分只读查询",
+        "stock_code": "支持中文简称与 6 位代码（通过 resolve_symbol 自动消歧为 XSHG/XSHE 规范代码）"
+      },
+      "output": {
+        "format": "JSON via Streamable HTTP MCP（附 contract_meta 单位/复权/PIT 元数据）",
+        "example_tools": [
+          "resolve_symbol",
+          "preview_public_daily_bars",
+          "search_data_catalog",
+          "describe_operation",
+          "get_latest_quotes",
+          "get_market_bars",
+          "get_index_constituents",
+          "get_stock_industry",
+          "query_operation"
+        ]
+      },
+      "access": {
+        "method": "远程 Streamable HTTP（https://spark-data.cn/mcp），另提供开源本地 uvx sparkdata-mcp 及 Python SDK",
+        "auth_required": false,
+        "api_key_required": "免 Key 可用 4 个公开工具；全量 9 工具支持官网免费版 API Key（Authorization: Bearer）"
+      },
+      "installation": {
+        "command": "npx skills add sparkdata-cn/sparkdata-examples --skill sparkdata-market-data",
+        "url": "https://spark-data.cn/mcp",
+        "alternatives": [
+          "openclaw skills install @sparkdata/sparkdata-market-data",
+          "uvx sparkdata-mcp login",
+          "pip install \"sparkdata[pandas]\""
+        ]
+      },
+      "cost": "free_limited",
+      "pricing_note": "免 Key 可试 4 个公开工具；官网免费版 API Key 含基础行情模块（不限总调用次数，按 RPM 管控），进阶模块按需订阅，详见 https://spark-data.cn/v1/billing/pricing?view=current",
+      "official_url": "https://spark-data.cn",
+      "github": "github.com/sparkdata-cn/sparkdata-mcp",
+      "maintainer": "SparkData",
+      "tags": [
+        "mcp",
+        "skill",
+        "A股",
+        "K线",
+        "复权",
+        "资金流",
+        "两融",
+        "估值",
+        "PIT财报",
+        "指数成分",
+        "公募基金",
+        "只读"
       ]
     }
   ]
