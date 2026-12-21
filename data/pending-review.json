@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15",
-  "last_updated": "2026-12-15",
+  "version": "2026-12-21",
+  "last_updated": "2026-12-21",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
@@ -3714,6 +3714,26 @@
       "source": "npm",
       "found_date": "2026-12-15",
       "status": "pending_review"
+    },
+    {
+      "name": "opc-finance-mcp",
+      "version": "0.18.3",
+      "description": "OPC智能财务 MCP Server —— 让 AI 客户端直接查账、记账、传票",
+      "link": "https://www.npmjs.com/package/opc-finance-mcp",
+      "scope": "global",
+      "source": "npm",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "wson-stock-mcp",
+      "version": "0.1.0",
+      "description": "Wson A-share review MCP server: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
+      "link": "https://www.npmjs.com/package/wson-stock-mcp",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -4490,6 +4510,66 @@
       "scope": "cn",
       "source": "github_search",
       "found_date": "2026-12-15",
+      "status": "pending_review"
+    },
+    {
+      "name": "FinanceToolkit",
+      "full_name": "JerBouma/FinanceToolkit",
+      "description": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30",
+      "link": "https://github.com/JerBouma/FinanceToolkit",
+      "stars": 5650,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "ai-trading-agent",
+      "full_name": "zeeekh35k/ai-trading-agent",
+      "description": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claud",
+      "link": "https://github.com/zeeekh35k/ai-trading-agent",
+      "stars": 294,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "ai-stock-screener",
+      "full_name": "yyexee/ai-stock-screener",
+      "description": "AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.",
+      "link": "https://github.com/yyexee/ai-stock-screener",
+      "stars": 257,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "stock-market-crash",
+      "full_name": "casoukmilert/stock-market-crash",
+      "description": "stock market crash monitor: open-source Python CLI for drawdown alerts, a transparent crash-risk score built from VIX, drawdown and breadth, and historical drawdown replay from bundled daily data.",
+      "link": "https://github.com/casoukmilert/stock-market-crash",
+      "stars": 105,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "nse-india-api",
+      "full_name": "85599/nse-india-api",
+      "description": "Self-hosted REST API & async Python SDK for live NSE India (nseindia.in) stock market data with 20s rate-limit guard & TTL caching",
+      "link": "https://github.com/85599/nse-india-api",
+      "stars": 7,
+      "language": "Python",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-21",
       "status": "pending_review"
     }
   ]
