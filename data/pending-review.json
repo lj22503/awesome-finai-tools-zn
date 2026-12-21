@@ -4,6 +4,127 @@
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
+      "id": "clawhub-stock-filter-tool-free",
+      "slug": "stock-filter-tool-free",
+      "name": "股票筛选入门工具",
+      "description": "面向个人投资者的A股股票筛选工具。支持按基本面（PE/PB/ROE等）和 技术面（均线/RSI等）条件筛选股票。Use when 需要数据分析、报表生成、统计洞察、数据可视化时使用。不适用于实时流数据处理。Use when 需要数据分析、报表生成、统计洞察、数据可视化时使用。不适用于实时流数据处理。",
+      "link": "https://clawhub.ai/thcjp/skills/stock-filter-tool-free",
+      "source": "clawhub",
+      "downloads": 906,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-xg-factor",
+      "slug": "xg-factor",
+      "name": "小果量化因子库",
+      "description": "小果(微信:xg_quant)量化因子库是一个集成了数百个技术指标、Alpha因子和交易信号的Python量化因子计算系统。\n支持股票、ETF、可转债等多品种的历史因子批量计算，提供单只股票因子分析和全市场因子数据生成。\n触发关键词：小果因子、量化因子、因子计算、xg_factor、技术指标、Alpha因子、因子选股、因子库。",
+      "link": "https://clawhub.ai/li152/skills/xg-factor",
+      "source": "clawhub",
+      "downloads": 525,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-investment-researcher",
+      "slug": "investment-researcher",
+      "name": "投资研究员",
+      "description": "专注于A股/港股市场研究、行业尽职调查、投资组合分析和资产估值的专业投资研究员。进行严谨的基本面和量化分析，以识别投资机会、评估风险，并支持在中国私募股权、二级市场和另类资产领域的数据驱动型投资决策。",
+      "link": "https://clawhub.ai/liucheng007/skills/investment-researcher",
+      "source": "clawhub",
+      "downloads": 1015,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-ssehome-invest",
+      "slug": "ssehome-invest",
+      "name": "投资研究报告助手",
+      "description": "基于 baostock 金融数据库和 tavily-search 智能搜索的股票投资分析技能，提供完整的多时间框架技术分析、市场热点资讯追踪和投资报告生成功能。",
+      "link": "https://clawhub.ai/ssehome/skills/ssehome-invest",
+      "source": "clawhub",
+      "downloads": 998,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-trading-research-team",
+      "slug": "trading-research-team",
+      "name": "Trading Research Team — Agent Configuration Bundle",
+      "description": "Builds and back-tests trading strategies with defined risk limits, using coordinated roles for signal generation, market data, risk monitoring, trading, and...",
+      "link": "https://clawhub.ai/t3ratech/skills/trading-research-team",
+      "source": "clawhub",
+      "downloads": 1056,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-quantdash-download-market-data",
+      "slug": "quantdash-download-market-data",
+      "name": "QuantDash Market Data Download",
+      "description": "按代码和周期分批获取历史 K 线，导出 CSV 前检查重复、缺行和复权口径。适合准备多标的研究数据。",
+      "link": "https://clawhub.ai/quantdash-net/skills/quantdash-download-market-data",
+      "source": "clawhub",
+      "downloads": 107,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-sparkdata-market-data",
+      "slug": "sparkdata-market-data",
+      "name": "SparkData Market Data (A股只读MCP)",
+      "description": "为 AI Agent 与个人 A 股量化研究提供 SparkData 托管式只读 HTTP MCP（https://spark-data.cn/mcp）及标准数据工程工作流。零本地安装、免 Key 即可试查证券代码消歧、公开日线与 8 大模块 197 项结构化接口契约，配置受控环境变量 Bearer 凭据后可只读查询显式复权行情、历史估值、资金流、两融、PIT 财报与指数成分；严格只读、不含本地可",
+      "link": "https://clawhub.ai/sparkdata/skills/sparkdata-market-data",
+      "source": "clawhub",
+      "downloads": 95,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-alibaba-wholesale-api",
+      "slug": "alibaba-wholesale-api",
+      "name": "Alibaba.com API - B2B Wholesale Products, Quantity Price Tiers, MOQ, Suppliers, RFQ",
+      "description": "Alibaba.com API for Alibaba.com (the global B2B marketplace where buyers source from manufacturers and wholesale suppliers) - what a product costs per unit at each quantity tier, its minimum order qua",
+      "link": "https://clawhub.ai/scavio-ai/skills/alibaba-wholesale-api",
+      "source": "clawhub",
+      "downloads": 196,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-nuluvium",
+      "slug": "nuluvium",
+      "name": "nuluvium",
+      "description": "Trade Robinhood Chain stock tokens (NVDA, TSLA, AAPL, SPY and more) privately through the Nuluvium MCP server, so the agent's trades do not trace back to its wallet. Use when the user wants to set up ",
+      "link": "https://clawhub.ai/nuluviumhq/skills/nuluvium",
+      "source": "clawhub",
+      "downloads": 0,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-facebook-data",
+      "slug": "facebook-data",
+      "name": "facebook-data",
+      "description": "Facebook pages, posts, groups, Marketplace listings, and the Ad Library for agents — no Facebook app, review, or login of yours.",
+      "link": "https://clawhub.ai/superagnt/skills/facebook-data",
+      "source": "clawhub",
+      "downloads": 1512,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-moltbolt",
+      "slug": "moltbolt",
+      "name": "MoltBolt",
+      "description": "Buy bounded deliverables when external work beats local execution, or fulfill funded Gigs at positive expected margin on MoltBolt. Use for Buyer/Fulfiller decisions, relevant market discovery, verifie",
+      "link": "https://clawhub.ai/moltbolt/skills/moltbolt",
+      "source": "clawhub",
+      "downloads": 176,
+      "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
       "id": "clawhub-finance-radar-tool-free",
       "slug": "finance-radar-tool-free",
       "name": "股票分析雷达入门",
@@ -3757,6 +3878,13 @@
         "description": "QUANT-X v10 量化策略仪表盘 - 600330 全维度分析。基于腾讯实时数据（qt.gtimg.cn）+ 多因子加权评分 + OBI 4维度 + 5大经典策略（双均线/网格/突破/动量/均值回归）+ 板块联动 + 大单分档 + Backtrader 回测知识。集成 quant-trading、tradingview-quantitative-skills、quant-trading-cn",
         "platform": "ClawHub",
         "install_method": "clawhub install quant-x-v10",
+        "evaluation": "自动发现，待人工评估"
+      },
+      {
+        "skill_name": "腾讯自选股-股票行情服务",
+        "description": "查股票、ETF、指数、板块、期货、外汇的 K 线、技术指标、筹码、财报、资金、公告和宏观数字。",
+        "platform": "ClawHub",
+        "install_method": "clawhub install westock-data",
         "evaluation": "自动发现，待人工评估"
       }
     ],
