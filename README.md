@@ -82,6 +82,7 @@
 | [同花顺官方 Financial-API](#同花顺官方-financial-api) | API | ⚠️ | 同花顺（HiThink）官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，… | [GitHub 仓库](https://github.com/HiThink-Tech/Financial-API) |
 | [FQGate-agent](#fqgate-agent) | MCP | ✅ | 同花顺免费开源 AI 插件，为 Codex / Claude Code / WorkBuddy / OpenC… | `powershell.exe -NoProfile -ExecutionPolicy …` |
 | [easy-stock](#easy-stock) | 框架 | ✅ | 面向个人投资者的本地股票分析工具，自动抓取并整理行情、财务指标与技术形态，生成可视化看板 | git clone [GitHub 仓库](https://github.com/jundizhou/easy-stock) |
+| [SparkData MCP](#sparkdata-mcp) | MCP | ⚠️ | 托管式只读 A 股/指数/公募基金 MCP，免 Key 试 4 公开工具，覆盖 8 大模块 / 197 结构化接口（显式复权/资金流/PIT财报） | `https://spark-data.cn/mcp` |
 
 ### 💬 Sentiment（舆情/社区）
 
@@ -695,6 +696,26 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./installer/runtime/inst
 ```bash
 git clone https://github.com/jundizhou/easy-stock && pip install -r requirements.txt
 ```
+
+---
+
+
+### SparkData MCP
+
+**类型**：MCP / Skill　|　**费用**：⚠️ 免费额度  
+**费用说明**：免 Key 可直接调用 4 个公开只读工具（代码消歧、公开日线、目录与契约检索）；官网免费版 API Key 含基础行情模块，进阶模块按需订阅  
+**GitHub**：[github.com/sparkdata-cn/sparkdata-mcp](https://github.com/sparkdata-cn/sparkdata-mcp) · [github.com/sparkdata-cn/sparkdata-examples](https://github.com/sparkdata-cn/sparkdata-examples)  
+**官网**：[https://spark-data.cn](https://spark-data.cn)  
+**维护方**：SparkData  
+
+托管式只读 A 股、指数与公募基金结构化数据 MCP（Official MCP Registry：`io.github.sparkdata-cn/sparkdata-mcp`），零本地安装、严格只读（不含交易或投顾），每次返回附带单位、显式复权口径（`raw`/`forward`/`backward`）与 PIT 披露元数据。
+
+**输入**：中文简称或 6 位代码（`resolve_symbol` 一步消歧）、日期范围与显式复权口径  
+**输出覆盖**：规范化 K 线 / 实时快照 / 资金流 / 历史估值 / 两融 / PIT 财报 / 指数历史成分股 / 申万 SW2021 行业 / 公募基金  
+**输出格式**：Streamable HTTP JSON-RPC 2.0（`https://spark-data.cn/mcp`）  
+**接入方式**：远程托管端点直连，同时已上架腾讯 SkillHub（`@sparkdata/sparkdata-market-data`）、魔搭 ModelScope MCP、ClawHub 与 `skills.sh`  
+
+**接入**：`https://spark-data.cn/mcp` ｜ `npx skills add sparkdata-cn/sparkdata-examples --skill sparkdata-market-data`
 
 ---
 
