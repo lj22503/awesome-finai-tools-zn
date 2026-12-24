@@ -2179,6 +2179,40 @@
         "财务指标",
         "非商业许可"
       ]
+    },
+    {
+      "id": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "category": "market_data",
+      "type": "mcp",
+      "description": "韩国股票（KOSPI/KOSDAQ/KONEX）T+1 确认收盘价、DART 披露时间与季度业绩，免费远程 MCP server，12个只读tool，无需API key（非实时行情）",
+      "input": {
+        "intent": "查询韩国股票 T+1 确认收盘价、DART 披露时间与季度业绩"
+      },
+      "output": {
+        "format": "MCP tool results (JSON)"
+      },
+      "access": {
+        "method": "Streamable HTTP https://mcp.aikstockdata.com/mcp",
+        "auth_required": false,
+        "api_key_required": false
+      },
+      "installation": {
+        "url": "https://mcp.aikstockdata.com/mcp"
+      },
+      "cost": "free",
+      "pricing_note": "免费，无需注册",
+      "official_url": "https://aikstockdata.com",
+      "github": "github.com/na77tech-creator/aikstockdata",
+      "maintainer": "na77tech-creator",
+      "tags": [
+        "韩国股票",
+        "KOSPI",
+        "KOSDAQ",
+        "KONEX",
+        "MCP",
+        "DART"
+      ]
     }
   ]
 }
