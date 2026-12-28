@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-21",
-  "last_updated": "2026-12-21",
+  "version": "2026-12-28",
+  "last_updated": "2026-12-28",
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
@@ -3855,6 +3855,26 @@
       "source": "npm",
       "found_date": "2026-12-21",
       "status": "pending_review"
+    },
+    {
+      "name": "tradingagents-dsh",
+      "version": "0.6.0",
+      "description": "A-share multi-agent research desk for DeepSeek Harness",
+      "link": "https://www.npmjs.com/package/tradingagents-dsh",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "name": "dsh-xueqiu",
+      "version": "1.29.5",
+      "description": "雪球股票行情面板 — DeepSeek Harness 免登录查看 A股/港美股实时行情、K线/分时图、热榜、搜索、7x24 快讯与热议 KOL，嵌入式面板 + 可拖拽行情徽标，免 API Key，内置请求节流、TTL 缓存与 Cookie 自动续期。A login-free Xueqiu stock market panel for DeepSeek Harness: live A-share/HK/US stock quotes, candlestick & minute charts, hot li",
+      "link": "https://www.npmjs.com/package/dsh-xueqiu",
+      "scope": "cn",
+      "source": "npm",
+      "found_date": "2026-12-28",
+      "status": "pending_review"
     }
   ],
   "institution_candidates": {
@@ -4698,6 +4718,30 @@
       "scope": "global",
       "source": "github_search",
       "found_date": "2026-12-21",
+      "status": "pending_review"
+    },
+    {
+      "name": "FinanceMCP",
+      "full_name": "guangxiangdebizi/FinanceMCP",
+      "description": "面向 AI Agent 的金融数据与量化研究 MCP 服务器。集成 Binance、Tushare、Gildata（恒生聚源）、Qveris、Twingly 等，支持多数据源自动路由与来源追溯。可查询 A 股、港股、美股和加密资产行情，以及财报、宏观数据和财经新闻。部分公开数据免 Key。内置 610 个指标与因子定义，支持自定义公式、跨标的筛选和因子检验。",
+      "link": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "stars": 888,
+      "language": "TypeScript",
+      "scope": "cn",
+      "source": "github_search",
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "name": "mcp-trader",
+      "full_name": "wshobson/mcp-trader",
+      "description": "A Model Context Protocol (MCP) server for stock traders",
+      "link": "https://github.com/wshobson/mcp-trader",
+      "stars": 274,
+      "language": "",
+      "scope": "global",
+      "source": "github_search",
+      "found_date": "2026-12-28",
       "status": "pending_review"
     }
   ]
