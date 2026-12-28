@@ -4,6 +4,127 @@
   "note": "自动巡检发现的待审条目。人工确认后再并入 tools.json / institution-skills.json；本文件不参与 README / llms.txt 生成。",
   "items": [
     {
+      "id": "clawhub-fin-sensitivity-tornado-calc",
+      "slug": "fin-sensitivity-tornado-calc",
+      "name": "金融与商业模型确定性单因子敏感性龙卷风图（Tornado）与多情景压力矩阵核算器",
+      "description": "Rank one-at-a-time KPI swings, estimate crossings and test two-way grids with exact formula ratios and Decimal reporting.",
+      "link": "https://clawhub.ai/ruifeng-zhou/skills/fin-sensitivity-tornado-calc",
+      "source": "clawhub",
+      "downloads": 54,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-finance-radar-tool-pro",
+      "slug": "finance-radar-tool-pro",
+      "name": "股票分析雷达专业版",
+      "description": "专业股票与加密货币分析平台，支持批量分析、组合追踪、价格告警、传闻检测及自定义评分模型，面向专业投资者和机构。",
+      "link": "https://clawhub.ai/thcjp/skills/finance-radar-tool-pro",
+      "source": "clawhub",
+      "downloads": 516,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-stockstar-capital-chips",
+      "slug": "stockstar-capital-chips",
+      "name": "Stockstar Capital Chips - 证券之星资金筹码",
+      "description": "查询 A 股资金与筹码数据，数据来源证券之星（quote.stockstar.com），覆盖龙虎榜（上榜个股、上榜原因、 买卖前五营业部席位）、大宗交易（逐笔成交、折溢价、机构专用席位）、融资融券（总量、明细 Top20、 个股历史、余额趋势），并提供市场级“资金面日报”与个股级“资金面档案”两个联合视图。 触发词：龙虎榜、上榜、上榜原因、游资、机构专用、营业部、席位、大宗交易、折价、溢价、折溢率",
+      "link": "https://clawhub.ai/stockstar1996/skills/stockstar-capital-chips",
+      "source": "clawhub",
+      "downloads": 112,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-stockstar-comment",
+      "slug": "stockstar-comment",
+      "name": "Stockstar Comment - 证券之星千股千评",
+      "description": "查询证券之星“千股千评”个股估值评分数据（quote.stockstar.com/Comment/），覆盖沪深 A 股与港股： 好投资评级（公司质量）、好价格评级（估值吸引力）、千股千评评语、六维评分（护城河、成长性、 盈利能力、财务健康、安全边际、股息率）以及 AI 估值分析全文；支持按代码或名称查询、浏览点评列表。 触发词：千股千评、个股点评、股票点评、好投资评级、好价格评级、护城河、六维评分",
+      "link": "https://clawhub.ai/stockstar1996/skills/stockstar-comment",
+      "source": "clawhub",
+      "downloads": 106,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-bid-prequal-shortlist-audit",
+      "slug": "bid-prequal-shortlist-audit",
+      "name": "招投标资格预审（有限数量制）量化打分、入围截断线与同分并列合规审计器",
+      "description": "Check mandatory gates, weighted totals, shortlist ties and competition before bidding.",
+      "link": "https://clawhub.ai/ruifeng-zhou/skills/bid-prequal-shortlist-audit",
+      "source": "clawhub",
+      "downloads": 57,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-vendor-tco-ahp-topsis-rank",
+      "slug": "vendor-tco-ahp-topsis-rank",
+      "name": "采购供应商全周期 TCO 与多准则量化比选（AHP 一致性校验 / TOPSIS 贴近度）决策核算器",
+      "description": "Compare vendor lifecycle costs and test AHP consistency, TOPSIS and weighted-sum rank stability offline.",
+      "link": "https://clawhub.ai/ruifeng-zhou/skills/vendor-tco-ahp-topsis-rank",
+      "source": "clawhub",
+      "downloads": 57,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-vectordb-hnsw-ram-sizer",
+      "slug": "vectordb-hnsw-ram-sizer",
+      "name": "向量数据库（HNSW / IVF-PQ）索引内存占用、量化压缩比、分片规划与 OOM 风险核算器",
+      "description": "Compare vector index memory, storage, cost and capacity under proposed assumptions.",
+      "link": "https://clawhub.ai/ruifeng-zhou/skills/vectordb-hnsw-ram-sizer",
+      "source": "clawhub",
+      "downloads": 48,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-gov-budget-perf-kpi-audit",
+      "slug": "gov-budget-perf-kpi-audit",
+      "name": "财政项目预算绩效目标（产出/效益/满意度）指标量化完整度与执行偏离度审计器",
+      "description": "Audit nine public budget KPI dimensions, target expressions, spending and weighted achievement.",
+      "link": "https://clawhub.ai/ruifeng-zhou/skills/gov-budget-perf-kpi-audit",
+      "source": "clawhub",
+      "downloads": 53,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-guhang",
+      "slug": "guhang",
+      "name": "Guhang A-Share Market Data",
+      "description": "A股行情数据平台（guhang）Agent Skill：只读查询 A 股实时行情、L1 分钟 bar、涨停/跌停与连板梯队、集合竞价、题材板块、龙虎榜、新闻公告、研报/F10 内容混合检索、历史分钟线、复权/回测数据与数据质量。面向 Agent 提供场景包优先的 REST/MCP/SSE 入口、任务路由、元数据搜索、配额自查与连接自检；仅作只读数据查询，不构成投资建议、不提供荐股或交易服务。",
+      "link": "https://clawhub.ai/yaoyi0427/skills/guhang",
+      "source": "clawhub",
+      "downloads": 113,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-market-data-unified",
+      "slug": "market-data-unified",
+      "name": "market-data-unified",
+      "description": "Unified public market data across Binance, Bybit, OKX, and Hyperliquid — tickers, order books, OHLCV candles, funding rates, and cross-exchange price comparison via ccxt. No API keys required. Use whe",
+      "link": "https://clawhub.ai/eplt/skills/market-data-unified",
+      "source": "clawhub",
+      "downloads": 127,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
+      "id": "clawhub-apiguru-amazon-data",
+      "slug": "apiguru-amazon-data",
+      "name": "apiguru-amazon-data",
+      "description": "Live Amazon marketplace data from Apiguru (a paid third-party API, 3 free calls a day) - product details, prices, reviews, keyword search, best-sellers, deals, offers and stock, seller profiles, acros",
+      "link": "https://clawhub.ai/apiguru-app/skills/apiguru-amazon-data",
+      "source": "clawhub",
+      "downloads": 3309,
+      "found_date": "2026-12-28",
+      "status": "pending_review"
+    },
+    {
       "id": "clawhub-stock-filter-tool-free",
       "slug": "stock-filter-tool-free",
       "name": "股票筛选入门工具",
