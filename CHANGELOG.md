@@ -4,6 +4,31 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.4.7] - 2026-12-30
+
+### Added
+
+- 收录 4 个工具，`data/tools.json` 由 55 增至 **59** 个
+  - **SparkData MCP**（`market_data` / mcp）：托管式只读 A 股、指数与公募基金结构化数据 MCP，免 Key 可试 4 个公开工具，覆盖 8 大模块 / 197 接口
+  - **KK资本 A股涨停复盘 MCP**（`market_data` / mcp）：免费免 key 的收盘涨停复盘数据层，连板天梯、晋级率、题材归簇与生命周期
+  - **财报CT (CaibaoCT)**（`analysis` / mcp）：公开法定财报排雷体检、TTM 现金流校准、非标审计红线核查，附 `skills/analysis/caibaoct/SKILL.md`
+  - **FinHot**（`news` / mcp）：中英双语财经新闻热榜与简报 MCP/API
+
+### Changed
+
+- `version` / `last_updated` 更新为 `2026-12-30`
+- `README.md` / `llms.txt` 由 `scripts/generate_readme.py` 重新生成（工具徽章 55 → 59，机构数保持 24）
+- 分类分布：market_data 31 / research 10 / analysis 7 / trading 6 / sentiment 3 / news 2；类型分布：mcp 16 / framework 13 / skill 12 / cli 11 / api 4 / python_lib 3
+
+### Fixed / Notes
+
+- 上述 4 条来自 open PR #10、#8、#7 与 issue #9。原 PR 均基于旧 base 且手工改写了 `README.md` / `llms.txt`，与生成器产出口径冲突，故**未直接 merge**：只摘取 `data/tools.json` 条目，由 `scripts/generate_readme.py` 统一重新生成目录
+- PR #2 Jacobian 驳回：通用数学库，仅有「可用于量化研究」的弱关联，不符合本站中国金融 AI 工具定位
+- issue #5 DisconfirmAI 退回补充：`type: web_app` 不在合法枚举（`cli | mcp | skill | framework | api | python_lib`）内
+- PR #11（韩国 KOSPI/KOSDAQ 数据源）、issue #3（按次计费 0.005 元/次）暂挂，待确认收录边界
+
+---
+
 ## [0.4.6] - 2026-09-22
 
 ### Changed

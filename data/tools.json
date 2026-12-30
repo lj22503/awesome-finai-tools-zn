@@ -1,6 +1,6 @@
 {
-  "version": "2026-09-21",
-  "last_updated": "2026-09-21",
+  "version": "2026-12-30",
+  "last_updated": "2026-12-30",
   "tools": [
     {
       "id": "opencli-eastmoney-quote",
@@ -341,6 +341,49 @@
         "财经",
         "新闻",
         "资讯"
+      ]
+    },
+    {
+      "id": "finhot",
+      "name": "FinHot",
+      "category": "news",
+      "type": "mcp",
+      "description": "免费只读中英双语财经新闻热榜与简报 MCP/API，聚合中国监管、交易所公告与全球财经快讯，支持趋势故事、日报/周报和快照同步",
+      "input": {
+        "intent": "查询中英财经新闻热榜、演化故事与定期简报",
+        "lang": "可选，zh 或 en",
+        "query": "可选，关键词检索"
+      },
+      "output": {
+        "format": "MCP tools / REST JSON / RSS",
+        "覆盖": [
+          "中英财经热榜",
+          "趋势故事与 AI 摘要",
+          "日报/周报/月报",
+          "公告与新闻条目"
+        ]
+      },
+      "access": {
+        "method": "远程 MCP / REST API / RSS，无需注册或 API Key",
+        "auth_required": false,
+        "api_key_required": false
+      },
+      "installation": {
+        "command": "claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp",
+        "url": "https://github.com/wangdada8208/finhot-mcp",
+        "verification": "python3 examples/rest-demo.py"
+      },
+      "cost": "free",
+      "official_url": "https://finhot.wangdada8208.xyz/agent",
+      "github": "github.com/wangdada8208/finhot-mcp",
+      "maintainer": "wangdada8208",
+      "tags": [
+        "财经新闻",
+        "金融热榜",
+        "MCP",
+        "双语",
+        "公告",
+        "免费API"
       ]
     },
     {
@@ -2142,6 +2185,52 @@
       ]
     },
     {
+      "id": "caibaoct",
+      "name": "财报CT (CaibaoCT)",
+      "category": "analysis",
+      "type": "mcp",
+      "description": "面向沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高去噪、非标审计硬红线核查与申万九大周期商品期货双口径加工价差服务，免注册免 API Key 支持远程 Streamable HTTP MCP、npx、Python 量化负向剔除滤网与 Agent Skill",
+      "input": {
+        "codes_or_sector": "必需，6 位 A 股代码、精确中文简称列表（如 600519,002594）或申万一级行业名（如 有色金属、ALL）"
+      },
+      "output": {
+        "fields": [
+          "signal_level",
+          "signal_label",
+          "redline_count",
+          "health_score",
+          "primary_conclusion",
+          "official_report_verify_hint",
+          "commodity_chains"
+        ],
+        "example": "{\"symbol\":\"600519\",\"name\":\"贵州茅台\",\"signal_level\":\"safe\",\"signal_label\":\"稳健\",\"health_score\":91}"
+      },
+      "access": {
+        "method": "远程 Streamable HTTP MCP (https://caibaoct.com/mcp) / npx / OpenAPI REST",
+        "auth_required": false,
+        "api_key_required": false,
+        "dependencies": []
+      },
+      "installation": {
+        "command": "npx -y caibaoct-mcp",
+        "url": "https://caibaoct.com/mcp",
+        "verification": "curl -fsS \"https://caibaoct.com/api/v1/stock/batch?codes=600519\""
+      },
+      "cost": "free",
+      "official_url": "https://caibaoct.com",
+      "github": "github.com/walkinginw/caibaoct",
+      "maintainer": "walkinginw",
+      "tags": [
+        "a股",
+        "财报排雷",
+        "现金流",
+        "审计红线",
+        "商品期货",
+        "mcp",
+        "量化过滤"
+      ]
+    },
+    {
       "id": "easy-stock",
       "name": "easy-stock",
       "category": "market_data",
@@ -2179,6 +2268,111 @@
         "财务指标",
         "非商业许可"
       ]
+    },
+    {
+      "id": "sparkdata-mcp",
+      "name": "SparkData MCP",
+      "category": "market_data",
+      "type": "mcp",
+      "description": "托管式只读 A 股/指数/公募基金结构化数据 MCP（https://spark-data.cn/mcp），零本地安装、免 Key 可试 4 公开工具，带 Bearer 凭据解锁全 9 只读工具，覆盖 8 大模块 / 197 接口（显式复权、资金流、历史估值、两融、PIT 财报与申万 SW2021 行业）",
+      "input": {
+        "intent": "A股证券代码消歧、显式复权K线、资金流、估值、PIT财报与指数成分只读查询",
+        "stock_code": "支持中文简称与 6 位代码（通过 resolve_symbol 自动消歧为 XSHG/XSHE 规范代码）"
+      },
+      "output": {
+        "format": "JSON via Streamable HTTP MCP（附 contract_meta 单位/复权/PIT 元数据）",
+        "example_tools": [
+          "resolve_symbol",
+          "preview_public_daily_bars",
+          "search_data_catalog",
+          "describe_operation",
+          "get_latest_quotes",
+          "get_market_bars",
+          "get_index_constituents",
+          "get_stock_industry",
+          "query_operation"
+        ]
+      },
+      "access": {
+        "method": "远程 Streamable HTTP（https://spark-data.cn/mcp），另提供开源本地 uvx sparkdata-mcp 及 Python SDK",
+        "auth_required": false,
+        "api_key_required": "免 Key 可用 4 个公开工具；全量 9 工具支持官网免费版 API Key（Authorization: Bearer）"
+      },
+      "installation": {
+        "command": "npx skills add sparkdata-cn/sparkdata-examples --skill sparkdata-market-data",
+        "url": "https://spark-data.cn/mcp",
+        "alternatives": [
+          "openclaw skills install @sparkdata/sparkdata-market-data",
+          "uvx sparkdata-mcp login",
+          "pip install \"sparkdata[pandas]\""
+        ]
+      },
+      "cost": "free_limited",
+      "pricing_note": "免 Key 可试 4 个公开工具；官网免费版 API Key 含基础行情模块（不限总调用次数，按 RPM 管控），进阶模块按需订阅，详见 https://spark-data.cn/v1/billing/pricing?view=current",
+      "official_url": "https://spark-data.cn",
+      "github": "github.com/sparkdata-cn/sparkdata-mcp",
+      "maintainer": "SparkData",
+      "tags": [
+        "mcp",
+        "skill",
+        "A股",
+        "K线",
+        "复权",
+        "资金流",
+        "两融",
+        "估值",
+        "PIT财报",
+        "指数成分",
+        "公募基金",
+        "只读"
+      ]
+    },
+    {
+      "id": "kk-stock-mcp",
+      "name": "KK资本 A股涨停复盘 MCP",
+      "category": "market_data",
+      "type": "mcp",
+      "description": "免费免 key 的 A股涨停复盘远程 MCP：连板天梯、市场KPI、晋级率、题材归簇/生命周期、单票2021-10以来涨停历史，共7个只读工具",
+      "input": {
+        "intent": "让 AI Agent 查询A股收盘涨停复盘事实，而不是依赖模型记忆或爬网页"
+      },
+      "output": {
+        "format": "JSON via MCP protocol",
+        "覆盖": [
+          "A股涨停复盘",
+          "连板天梯",
+          "晋级率",
+          "题材归簇",
+          "题材生命周期",
+          "单票涨停历史",
+          "2021-10以来收盘定版归档"
+        ]
+      },
+      "access": {
+        "method": "remote streamable-http MCP",
+        "auth_required": false,
+        "api_key_required": false
+      },
+      "installation": {
+        "command": "claude mcp add --transport http kk-stock https://keiicapital.cn/mcp",
+        "url": "https://keiicapital.cn/mcp"
+      },
+      "cost": "free",
+      "official_url": "https://keiicapital.cn/mcp-server",
+      "maintainer": "KK Capital",
+      "tags": [
+        "A股",
+        "涨停复盘",
+        "连板天梯",
+        "晋级率",
+        "题材生命周期",
+        "龙虎榜",
+        "MCP",
+        "免key",
+        "远程MCP",
+        "只读"
+      ],
+      "pricing_note": "免费、免注册、免 API key，只读历史归档"
     }
   ]
 }
