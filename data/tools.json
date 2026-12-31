@@ -2373,6 +2373,45 @@
         "只读"
       ],
       "pricing_note": "免费、免注册、免 API key，只读历史归档"
+    },
+    {
+      "id": "perphq",
+      "name": "PerpHQ",
+      "category": "market_data",
+      "type": "api",
+      "description": "公开永续合约资金费率快照，保留各交易所的结算间隔与时间戳，按 8 小时口径比较费率。",
+      "input": {
+        "intent": "按交易所比较主要币种的永续合约资金费率"
+      },
+      "output": {
+        "format": "JSON",
+        "fields": [
+          "exchange",
+          "symbol",
+          "fundingRatePct",
+          "intervalMinutes",
+          "normalized8hPct",
+          "ts"
+        ]
+      },
+      "access": {
+        "method": "HTTP GET，公开摘要无需注册或密钥",
+        "auth_required": false,
+        "api_key_required": false
+      },
+      "installation": {
+        "command": "curl -fsS https://perphq.com/api/public/summary",
+        "url": "https://perphq.com/api/public/summary"
+      },
+      "cost": "free",
+      "official_url": "https://perphq.com/zh/methodology",
+      "maintainer": "PerpHQ",
+      "tags": [
+        "永续合约",
+        "资金费率",
+        "衍生品",
+        "行情快照"
+      ]
     }
   ]
 }
