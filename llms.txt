@@ -2,7 +2,7 @@
 
 ## 网站/仓库简介
 
-Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-tools-zn），收录可接入 AI Agent 的 Market Data MCP、量化框架、券商 Skills、交易接口、数据 API，共 59 个工具、24 家机构 Skill。每周自动巡检 GitHub / npm / PyPI 更新。数据更新日期：2026-12-30。
+Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-tools-zn），收录可接入 AI Agent 的 Market Data MCP、量化框架、券商 Skills、交易接口、数据 API，共 60 个工具、24 家机构 Skill。每周自动巡检 GitHub / npm / PyPI 更新。数据更新日期：2026-12-30。
 
 ## 核心页面
 
@@ -51,6 +51,7 @@ Awesome FinAI Tools 是中国金融 AI 工具全景图（lj22503/awesome-finai-t
 | easy-stock | 框架 | ✅ | 面向个人投资者的本地股票分析工具，自动抓取并整理行情、财务指标与技术形态，生成可视化看板 |
 | SparkData MCP | MCP | ⚠️ | 托管式只读 A 股/指数/公募基金结构化数据 MCP（https://spark-data… |
 | KK资本 A股涨停复盘 MCP | MCP | ✅ | 免费免 key 的 A股涨停复盘远程 MCP：连板天梯、市场KPI、晋级率、题材归簇/生命… |
+| PerpHQ | API | ✅ | 公开永续合约资金费率快照，保留各交易所的结算间隔与时间戳，按 8 小时口径比较费率。 |
 ### 💬 Sentiment（舆情/社区）
 
 | 工具 | 类型 | 费用 | 一句话描述 |

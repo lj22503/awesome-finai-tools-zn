@@ -3,7 +3,7 @@
 <p>
   <a href="https://github.com/lj22503/awesome-finai-tools-zn/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square" /></a>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
-  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-59-blue?style=flat-square" /></a>
+  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-60-blue?style=flat-square" /></a>
   <a href="#每周自动更新"><img alt="Updated" src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30-brightgreen?style=flat-square" /></a>
   <a href="https://lj22503.github.io/awesome-finai-tools-zn/"><img alt="FinAI Bazaar" src="https://img.shields.io/badge/FinAI_Bazaar-Live-9E4427?style=flat-square" /></a>
 </p>
@@ -90,6 +90,7 @@
 | [easy-stock](#easy-stock) | 框架 | ✅ | 面向个人投资者的本地股票分析工具，自动抓取并整理行情、财务指标与技术形态，生成可视化看板 | git clone [GitHub 仓库](https://github.com/jundizhou/easy-stock) |
 | [SparkData MCP](#sparkdata-mcp) | MCP | ⚠️ | 托管式只读 A 股/指数/公募基金结构化数据 MCP（https://spark-data.cn/mcp… | `npx skills add sparkdata-cn/sparkdata-examp…` |
 | [KK资本 A股涨停复盘 MCP](#kk资本-a股涨停复盘-mcp) | MCP | ✅ | 免费免 key 的 A股涨停复盘远程 MCP：连板天梯、市场KPI、晋级率、题材归簇/生命周期、单票2021-… | claude mcp add --transport http kk-stock [keiicapital.cn](https://keiicapital.cn/mcp) |
+| [PerpHQ](#perphq) | API | ✅ | 公开永续合约资金费率快照，保留各交易所的结算间隔与时间戳，按 8 小时口径比较费率。 | curl -fsS [perphq.com](https://perphq.com/api/public/summary) |
 
 ### 💬 Sentiment（舆情/社区）
 
@@ -749,6 +750,27 @@ claude mcp add --transport http kk-stock https://keiicapital.cn/mcp
 ```
 
 ---
+
+```
+
+---
+
+### PerpHQ
+
+**类型**：API　|　**费用**：✅ 免费  
+**地址**：[perphq.com](https://perphq.com/zh/methodology)  
+**维护方**：PerpHQ  
+
+公开永续合约资金费率快照，保留各交易所的结算间隔与时间戳，按 8 小时口径比较费率。
+
+**输入**：intent=按交易所比较主要币种的永续合约资金费率  
+**输出字段**：exchange / symbol / fundingRatePct / intervalMinutes / normalized8hPct / ts  
+**输出格式**：JSON  
+**接入方式**：HTTP GET，公开摘要无需注册或密钥  
+
+**安装**：
+```bash
+curl -fsS https://perphq.com/api/public/summary
 
 
 #### 💬 Sentiment（舆情/社区）
