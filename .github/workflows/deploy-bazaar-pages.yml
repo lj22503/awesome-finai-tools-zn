@@ -1,0 +1,63 @@
+name: Deploy FinAI Bazaar Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/tools.json'
+      - 'data/institution-skills.json'
+      - 'scripts/build_bazaar.py'
+      - 'site/**'
+      - '.github/workflows/deploy-bazaar-pages.yml'
+  workflow_run:
+    workflows:
+      - 'Weekly FinAI Tools Update'
+      - 'Weekly China Platforms Update'
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build FinAI Bazaar data (stdlib only)
+        run: python3 scripts/build_bazaar.py
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
