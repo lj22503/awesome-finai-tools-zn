@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinAI Bazaar · 中国金融 AI 工具集市</title>
+  <meta name="description" content="实时同步 awesome-finai-tools-zn 仓库的中国金融 AI 工具交互式导航集市：按角色、场景、类型筛选 MCP / CLI / Skill / 框架 / 数据源，一键打包导出 Markdown 工具箱。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-block">
+        <div class="eyebrow">AWESOME FINAI TOOLS · 仓库自动同步</div>
+        <h1 class="brand-title">中国金融 AI 工具集市</h1>
+        <p class="brand-sub">覆盖 A股 / 港股 / 基金 / 期货 / 资讯与 Agent 接入 · 每次仓库合并自动构建发布</p>
+      </div>
+      <div class="masthead-actions">
+        <a id="repoLink" class="btn-outline" href="https://github.com/lj22503/awesome-finai-tools-zn" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+        <a id="submitLink" class="btn-accent" href="https://github.com/lj22503/awesome-finai-tools-zn/issues/new/choose" target="_blank" rel="noopener noreferrer">推荐工具</a>
+      </div>
+    </div>
+
+    <div class="container stats-strip" aria-label="仓库数据概览">
+      <div class="stat-item">
+        <span class="stat-value" id="statTotal">--</span>
+        <span class="stat-label">收录工具</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="statMcp">--</span>
+        <span class="stat-label">MCP 服务</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="statFree">--</span>
+        <span class="stat-label">免费/开源</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="statNoKey">--</span>
+        <span class="stat-label">免 Key 可用</span>
+      </div>
+      <div class="stat-item" id="statInstWrap" hidden>
+        <span class="stat-value" id="statInst">--</span>
+        <span class="stat-label">机构 Skill</span>
+      </div>
+      <div class="stat-item stat-updated">
+        <span class="stat-value" id="statUpdated">--</span>
+        <span class="stat-label">最近更新</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Error / Fallback Banner -->
+    <section id="loadError" class="error-card" hidden>
+      <h2>未能加载工具数据</h2>
+      <p id="loadErrorMsg">请确认已通过 HTTP 服务或 GitHub Pages 访问本页面，并且 <code>site/data/tools.json</code> 已由 <code>python3 scripts/build_bazaar.py</code> 生成。</p>
+      <pre class="cmd-preview">python3 scripts/build_bazaar.py &amp;&amp; python3 -m http.server 8000 -d site</pre>
+    </section>
+
+    <!-- View Switcher -->
+    <div class="view-tabs" id="viewTabs" role="tablist" aria-label="内容视图">
+      <button class="view-tab active" data-view="tools" role="tab" aria-selected="true">全部工具集市</button>
+      <button class="view-tab" data-view="institutions" role="tab" aria-selected="false" id="instTabBtn" hidden>机构 Skill 矩阵</button>
+    </div>
+
+    <!-- TOOLS VIEW -->
+    <section id="toolsView">
+      <!-- Starter Combos -->
+      <section class="combos-section" aria-label="推荐工具组合">
+        <div class="section-head">
+          <h2>新手直达组合</h2>
+          <span class="section-note">点击即可将推荐组合一键加入右下角「我的工具箱」</span>
+        </div>
+        <div class="combos-row" id="combosRow"></div>
+      </section>
+
+      <!-- Filters -->
+      <section class="filter-panel" aria-label="筛选工具">
+        <div class="search-sort-row">
+          <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="搜索工具名、功能描述、标签、维护方或安装命令（如：涨停、财报、ETF、MCP）…" autocomplete="off" />
+            <button id="clearSearchBtn" class="clear-search" type="button" hidden aria-label="清除搜索">×</button>
+          </div>
+          <div class="compact-selects">
+            <select id="categorySelect" aria-label="按分类筛选"></select>
+            <select id="typeSelect" aria-label="按类型筛选"></select>
+            <select id="costSelect" aria-label="按费用或 Key 筛选">
+              <option value="all">全部费用/门槛</option>
+              <option value="free">仅看免费 / 开源</option>
+              <option value="no_key">仅看免 Key</option>
+            </select>
+            <select id="sortSelect" aria-label="排序方式">
+              <option value="default">默认顺序</option>
+              <option value="free_first">免费优先</option>
+              <option value="nokey_first">免 Key 优先</option>
+              <option value="name_asc">名称 A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pill-group">
+          <div class="pill-label">按角色</div>
+          <div class="pill-list" id="rolePills"></div>
+        </div>
+
+        <div class="pill-group">
+          <div class="pill-label">按场景</div>
+          <div class="pill-list" id="scenarioPills"></div>
+        </div>
+
+        <div class="results-bar">
+          <div id="resultsSummary" class="results-summary">正在加载工具清单…</div>
+          <button id="resetFiltersBtn" class="btn-link" type="button" hidden>重置全部筛选</button>
+        </div>
+      </section>
+
+      <!-- Cards Grid -->
+      <section id="cardsGrid" class="cards-grid" aria-live="polite"></section>
+      <div id="emptyState" class="empty-state" hidden>
+        <p>当前筛选条件下没有匹配的工具。</p>
+        <button id="emptyResetBtn" class="btn-outline" type="button">显示全部工具</button>
+      </div>
+    </section>
+
+    <!-- INSTITUTIONS VIEW -->
+    <section id="institutionsView" hidden>
+      <div class="section-head">
+        <h2>机构 Skill 矩阵</h2>
+        <span class="section-note">自动同步自 <code>data/institution-skills.json</code></span>
+      </div>
+      <div id="instGrid" class="inst-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>数据来源：<a href="https://github.com/lj22503/awesome-finai-tools-zn" target="_blank" rel="noopener noreferrer">lj22503/awesome-finai-tools-zn</a> · 由 <code>scripts/build_bazaar.py</code> 自动构建，零手工维护 HTML。</div>
+      <div id="footerMeta"></div>
+    </div>
+  </footer>
+
+  <!-- Floating Toolbox Button -->
+  <button id="trayFab" class="tray-fab" type="button" aria-label="打开我的工具箱">
+    <span>我的工具箱</span>
+    <span class="tray-count" id="trayCount">0</span>
+  </button>
+
+  <!-- Tool Detail Drawer -->
+  <div id="detailBackdrop" class="backdrop" hidden></div>
+  <aside id="detailDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badges" id="drawerBadges"></div>
+        <h2 id="drawerTitle"></h2>
+        <div id="drawerMaintainer" class="drawer-sub"></div>
+      </div>
+      <button id="closeDetailBtn" class="icon-close" type="button" aria-label="关闭详情">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <button id="drawerTrayBtn" class="btn-accent" type="button">加入我的工具箱</button>
+      <a id="drawerRepoBtn" class="btn-outline" href="#" target="_blank" rel="noopener noreferrer">打开链接 ↗</a>
+    </div>
+  </aside>
+
+  <!-- Toolbox Tray Drawer -->
+  <div id="trayBackdrop" class="backdrop" hidden></div>
+  <aside id="trayDrawer" class="drawer drawer-tray" role="dialog" aria-modal="true" aria-labelledby="trayTitle" hidden>
+    <div class="drawer-header">
+      <div>
+        <div class="eyebrow">MY TOOLBOX</div>
+        <h2 id="trayTitle">我的工具箱</h2>
+        <div class="drawer-sub">已选 <span id="traySubCount">0</span> 个工具 · 可一键导出 Markdown 组合清单</div>
+      </div>
+      <button id="closeTrayBtn" class="icon-close" type="button" aria-label="关闭工具箱">×</button>
+    </div>
+    <div class="drawer-body" id="trayBody"></div>
+    <div class="drawer-footer tray-footer-actions">
+      <button id="copyMdBtn" class="btn-accent" type="button">复制 Markdown 清单</button>
+      <button id="downloadMdBtn" class="btn-outline" type="button">下载 .md</button>
+      <button id="clearTrayBtn" class="btn-link danger-link" type="button">清空</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
