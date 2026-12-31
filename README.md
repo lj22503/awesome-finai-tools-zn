@@ -1,23 +1,20 @@
 # Awesome FinAI Tools
 ### 中国金融 AI 工具全景图
-[[https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square]](https://github.com/lj22503/awesome-finai-tools-zn/stargazers)
-[[https://img.shields.io/badge/License-MIT-yellow?style=flat-square]](./LICENSE)
-[[https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-59-blue?style=flat-square]](#工具分类)
-[[https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30-brightgreen?style=flat-square]](#每周自动更新)
-[[https://img.shields.io/badge/FinAI_Bazaar-Live-9E4427?style=flat-square]](https://lj22503.github.io/awesome-finai-tools-zn/)
+<p>
+  <a href="https://github.com/lj22503/awesome-finai-tools-zn/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square" /></a>
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
+  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-59-blue?style=flat-square" /></a>
+  <a href="#每周自动更新"><img alt="Updated" src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30-brightgreen?style=flat-square" /></a>
+  <a href="https://lj22503.github.io/awesome-finai-tools-zn/"><img alt="FinAI Bazaar" src="https://img.shields.io/badge/FinAI_Bazaar-Live-9E4427?style=flat-square" /></a>
+</p>
 
 > 本仓库收录**中国金融 AI 工具**，包括 **Market Data MCP**、**量化框架**、**券商 Skills**、**金融 CLI**、**Python 金融库**。覆盖 **A股 / 港股 / 基金 / 期货** 行情数据、量化回测、因子挖掘、舆情分析、投研等场景。支持 **OpenClaw / Claude / Cursor / Codex / WorkBuddy / Coze** 等 AI Agent 平台。每周自动巡检更新。
-
-> **可逛的 AI 金融集市已上线：[https://lj22503.github.io/awesome-finai-tools-zn/](https://lj22503.github.io/awesome-finai-tools-zn/)**  
-> 支持 **8 个角色 × 10 个场景** 实时交叉筛选、**5 套新手开箱组合**、一键复制安装命令与工具箱导出 Markdown；页面与 `data/tools.json`（及机构 Skill 数据）**自动同步**，每周巡检后自动重建发布。
 
 [可逛的 AI 金融集市](https://lj22503.github.io/awesome-finai-tools-zn/) · [📋 完整工具清单](#工具分类) · [🔍 工具详情](#工具详情) · [🚀 快速上手](#快速上手) · [🤖 Agent 接入](#agent-接入) · [🏢 机构 Skill 矩阵](#-机构-skill-矩阵) · [📝 贡献指南](./CONTRIBUTING.md) · [📄 llms.txt](./llms.txt)
 
 > **可逛的 AI 金融集市已上线：[https://lj22503.github.io/awesome-finai-tools-zn/](https://lj22503.github.io/awesome-finai-tools-zn/)**  
 > 支持 **8 个角色 × 10 个场景** 实时交叉筛选、**5 套新手开箱组合**、一键复制安装命令与工具箱导出 Markdown；页面与 `data/tools.json`（及机构 Skill 数据）**自动同步**，每周巡检后自动重建发布。
 
-
-[📋 完整工具清单](#工具分类) · [🔍 工具详情](#工具详情) · [🚀 快速上手](#快速上手) · [🤖 Agent 接入](#agent-接入) · [🏢 机构 Skill 矩阵](#-机构-skill-矩阵) · [📝 贡献指南](./CONTRIBUTING.md) · [📄 llms.txt](./llms.txt)
 
 ---
 
