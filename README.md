@@ -3,7 +3,7 @@
 <p>
   <a href="https://github.com/lj22503/awesome-finai-tools-zn/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square" /></a>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
-  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-59-blue?style=flat-square" /></a>
+  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-60-blue?style=flat-square" /></a>
   <a href="#每周自动更新"><img alt="Updated" src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30-brightgreen?style=flat-square" /></a>
   <a href="https://lj22503.github.io/awesome-finai-tools-zn/"><img alt="FinAI Bazaar" src="https://img.shields.io/badge/FinAI_Bazaar-Live-9E4427?style=flat-square" /></a>
 </p>
@@ -144,6 +144,7 @@
 | [FIN-SKILLS（财跃星辰）](#fin-skills财跃星辰) | Skill | ❓ | 第三方金融技能市场，上架 finstep-mcp（金融数据）、龙虎榜解读、个股异动解读、基金分析、A股日报生成… | [fin-skills.finstep.cn](http://fin-skills.finstep.cn) |
 | [FinClaw（上财AIFinLab）](#finclaw上财aifinlab) | 框架 | ✅ | 上海财经大学AIFinLab开源项目，超1000个自研Skills，按银行/证券/保险/基金/期货/信托六大行… | git clone [GitHub 仓库](https://github.com/aifinlab/FinClaw) |
 | [AI Berkshire](#ai-berkshire) | 框架 | ✅ | 以巴菲特/芒格价值投资框架为核心的多智能体研究系统，覆盖商业模式、护城河、管理层、估值与能力圈判断，自动产出长… | git clone [GitHub 仓库](https://github.com/xbtlin/ai-berkshire) |
+| [Cue MCP](#cue-mcp) | MCP | ⚠️ | 按主题检索 A 股、港股财报章节，核对附注明细、原文和页码。 | [cuecue.cn](https://cuecue.cn/hub/agent.md) |
 
 ### 📰 News（新闻资讯）
 
@@ -1274,6 +1275,31 @@ git clone https://github.com/aifinlab/FinClaw
 **安装**：
 ```bash
 git clone https://github.com/xbtlin/ai-berkshire && pip install -r requirements.txt
+```
+
+---
+
+### Cue MCP
+
+**类型**：MCP　|　**费用**：⚠️ 免费额度  
+**费用说明**：需注册，免费额度内可试用。查询消耗积分，调用前请确认授权和可用额度。  
+**GitHub**：[github.com/sensedeal/cue-skills](https://github.com/sensedeal/cue-skills)  
+**官网**：[https://cuecue.cn/hub](https://cuecue.cn/hub)  
+**维护方**：Cue  
+
+按主题检索 A 股、港股财报章节，核对附注明细、原文和页码。
+
+**输入**：query=自然语言问题，注明公司、报告期、附注主题和出处要求  
+**输出覆盖**：财报章节 / 附注明细 / 原文与页码定位  
+**输出字段**：result.answer / result.sources  
+**输出格式**：JSON  
+**接入方式**：远程 MCP（Streamable HTTP，[mcp.cuecue.cn](https://mcp.cuecue.cn/api/cue/mcp)）。在支持的客户端登录 Cue 后调用 cue_search，也可在客户端安全设置中配置 API Key。  
+
+**接入**：[cuecue.cn](https://cuecue.cn/hub/agent.md)
+
+**使用**：
+```json
+{"query":"请查腾讯控股（00700）2024 年报中关联方应收款的期末余额，注明币种、单位、附注原文及页码。未披露的项目请标明，不用交易额代替余额。"}
 ```
 
 ---

@@ -50,6 +50,7 @@ triggers:
 | 免 Key 查 A股行情（MCP） | `mcp-eastmoney` | 东方财富公开延时接口，uvx 即用 |
 | A股盘后复盘/涨停梯队 | `wudao-mcp` | 63 工具远程 MCP，需 API Key |
 | A股财报/估值/宏观（MCP） | `cn-financial-mcp` | 42 工具，Apache-2.0 可自建 |
+| 查 A 股、港股年报附注原文及页码 | `cue-mcp` | 用 `cue_search` 指定公司、报告期和附注主题；[接入指南](https://cuecue.cn/hub/agent.md)，需登录，查询消耗积分 |
 | akshare 数据 MCP 封装 | `akshare-one-mcp` | Smithery / uvx 一键安装 |
 | 多源行情本地入库 | `AxData` | Python SDK + CLI + 本地 API |
 | 同花顺官方数据接口 | `hithink-financial-api` | 官方 API / MCP / CLI / Python |
