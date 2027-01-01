@@ -2373,6 +2373,54 @@
         "只读"
       ],
       "pricing_note": "免费、免注册、免 API key，只读历史归档"
+    },
+    {
+      "id": "cue-mcp",
+      "name": "Cue MCP",
+      "category": "analysis",
+      "type": "mcp",
+      "description": "查 A 股、港股年报附注原文，按页码定位关联方往来等明细。需登录。",
+      "input": {
+        "query": "自然语言问题，注明公司、报告期、附注主题和出处要求"
+      },
+      "output": {
+        "format": "JSON",
+        "覆盖": [
+          "财报章节",
+          "附注明细",
+          "原文与页码定位"
+        ],
+        "fields": [
+          "result.answer",
+          "result.sources"
+        ]
+      },
+      "access": {
+        "method": "远程 MCP（Streamable HTTP，https://mcp.cuecue.cn/api/cue/mcp）。在支持的客户端登录 Cue 后调用 cue_search，也可在客户端安全设置中填写 API Key。",
+        "auth_required": true,
+        "api_key_required": false
+      },
+      "installation": {
+        "url": "https://cuecue.cn/hub/agent.md"
+      },
+      "usage_lang": "json",
+      "usage": [
+        "{\"query\":\"请查腾讯控股（00700）2024 年报中关联方应收款的期末余额，注明币种、单位、附注原文及页码。未披露的项目请标明，不用交易额代替余额。\"}"
+      ],
+      "cost": "free_tier",
+      "pricing_note": "需注册，免费额度内可试用。查询消耗积分，调用前请确认授权和可用额度。",
+      "official_url": "https://cuecue.cn/hub",
+      "github": "github.com/sensedeal/cue-skills",
+      "maintainer": "Cue",
+      "tags": [
+        "MCP",
+        "A股",
+        "港股",
+        "年报原文",
+        "财报原文",
+        "财报附注",
+        "原文定位"
+      ]
     }
   ]
 }

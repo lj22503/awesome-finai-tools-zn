@@ -3,7 +3,7 @@
 <p>
   <a href="https://github.com/lj22503/awesome-finai-tools-zn/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lj22503/awesome-finai-tools-zn?style=flat-square" /></a>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
-  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-59-blue?style=flat-square" /></a>
+  <a href="#工具分类"><img alt="Tools" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-60-blue?style=flat-square" /></a>
   <a href="#每周自动更新"><img alt="Updated" src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30-brightgreen?style=flat-square" /></a>
   <a href="https://lj22503.github.io/awesome-finai-tools-zn/"><img alt="FinAI Bazaar" src="https://img.shields.io/badge/FinAI_Bazaar-Live-9E4427?style=flat-square" /></a>
 </p>
@@ -114,6 +114,7 @@
 | [tradex-hub](#tradex-hub) | MCP | ✅ | 面向量化与投研的 MCP 工具集线器，聚合 129 个 MCP 工具，统一接入数据、因子、回测与交易相关能力 | git clone [GitHub 仓库](https://github.com/wolfjkd/tradex-hub) |
 | [Awesome Finance Skills](#awesome-finance-skills) | Skill | ✅ | 金融领域 Agent Skills 合集，以标准 Skill 形式封装财报分析、估值建模、行业研究等能力，一条… | `npx skills add RKiding/Awesome-finance-skil…` |
 | [财报CT (CaibaoCT)](#财报ct-caibaoct) | MCP | ✅ | 面向沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高… | `npx -y caibaoct-mcp` |
+| [Cue MCP](#cue-mcp) | MCP | ⚠️ | 查 A 股、港股年报附注原文，按页码定位关联方往来等明细。需登录。 | [cuecue.cn](https://cuecue.cn/hub/agent.md) |
 
 ### 🔄 Trading（交易执行）
 
@@ -956,6 +957,31 @@ npx skills add RKiding/Awesome-finance-skills
 **安装**：
 ```bash
 npx -y caibaoct-mcp
+```
+
+---
+
+### Cue MCP
+
+**类型**：MCP　|　**费用**：⚠️ 免费额度  
+**费用说明**：需注册，免费额度内可试用。查询消耗积分，调用前请确认授权和可用额度。  
+**GitHub**：[github.com/sensedeal/cue-skills](https://github.com/sensedeal/cue-skills)  
+**官网**：[https://cuecue.cn/hub](https://cuecue.cn/hub)  
+**维护方**：Cue  
+
+查 A 股、港股年报附注原文，按页码定位关联方往来等明细。需登录。
+
+**输入**：query=自然语言问题，注明公司、报告期、附注主题和出处要求  
+**输出覆盖**：财报章节 / 附注明细 / 原文与页码定位  
+**输出字段**：result.answer / result.sources  
+**输出格式**：JSON  
+**接入方式**：远程 MCP（Streamable HTTP，[mcp.cuecue.cn](https://mcp.cuecue.cn/api/cue/mcp)）。在支持的客户端登录 Cue 后调用 cue_search，也可在客户端安全设置中填写 API Key。  
+
+**接入**：[cuecue.cn](https://cuecue.cn/hub/agent.md)
+
+**使用**：
+```json
+{"query":"请查腾讯控股（00700）2024 年报中关联方应收款的期末余额，注明币种、单位、附注原文及页码。未披露的项目请标明，不用交易额代替余额。"}
 ```
 
 ---
